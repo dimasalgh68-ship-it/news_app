@@ -53,7 +53,7 @@ class NewsService {
         'page': page.toString(),
         'pageSize': pageSize.toString(),
       };
-
+        
       if (sortBy != null && sortBy.isNotEmpty) {
         queryParams['sortBy'] = sortBy;
       }

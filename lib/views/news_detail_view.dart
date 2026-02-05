@@ -1,5 +1,5 @@
-import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
+import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/services.dart';
 import 'package:get/route_manager.dart';
 import 'package:news_app/models/news_article.dart';
@@ -11,7 +11,6 @@ import 'package:url_launcher/url_launcher.dart';
 class NewsDetailView extends StatelessWidget {
   final NewsArticle article = Get.arguments as NewsArticle;
   NewsDetailView({super.key});
-
 
   @override
   Widget build(BuildContext context) {
@@ -136,7 +135,6 @@ class NewsDetailView extends StatelessWidget {
                   ),
                   SizedBox(height: 16),
 
-
                   // Title
                   if (article.title != null) ...[
                     Text(
@@ -151,7 +149,6 @@ class NewsDetailView extends StatelessWidget {
                     SizedBox(height: 16),
                   ],
 
-
                   // Description
                   if (article.description != null) ...[
                     Text(
@@ -164,7 +161,6 @@ class NewsDetailView extends StatelessWidget {
                     ),
                     SizedBox(height: 20),
                   ],
-
 
                   // Content
                   if (article.content != null) ...[
@@ -188,7 +184,6 @@ class NewsDetailView extends StatelessWidget {
                     SizedBox(height: 24),
                   ],
 
-
                   // Read More Button
                   if (article.url != null) ...[
                     SizedBox(
@@ -209,7 +204,6 @@ class NewsDetailView extends StatelessWidget {
                     ),
                   ],
 
-
                   SizedBox(height: 32),
                 ],
               ),
@@ -219,7 +213,6 @@ class NewsDetailView extends StatelessWidget {
       ),
     );
   }
-
 
   void _copyLink() {
     if (article.url != null) {
@@ -232,7 +225,6 @@ class NewsDetailView extends StatelessWidget {
       );
     }
   }
-
 
   void _openInBrowser() async {
     if (article.url != null) {
@@ -249,7 +241,6 @@ class NewsDetailView extends StatelessWidget {
     }
   }
 
-
   void _shareArticle() {
     if (article.url != null) {
       // ignore: deprecated_member_use
@@ -260,7 +251,3 @@ class NewsDetailView extends StatelessWidget {
     }
   }
 }
-
-
-
-

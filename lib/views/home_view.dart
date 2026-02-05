@@ -5,6 +5,7 @@ import 'package:news_app/routes/app_pages.dart';
 import 'package:news_app/widgets/category_chip.dart';
 import 'package:news_app/widgets/loading_shimmer.dart';
 import 'package:news_app/widgets/news_card.dart';
+// Library khusus untuk EdgeInsets
 
 class HomeView extends GetView<NewsController> {
   const HomeView({super.key});
